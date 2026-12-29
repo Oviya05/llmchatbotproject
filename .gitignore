@@ -1,0 +1,9 @@
+
+# Virtual environment
+
+.env
+venv/
+__pycache__/
+.idea/
+.vscode/
+
